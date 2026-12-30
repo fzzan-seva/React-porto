@@ -7,7 +7,7 @@ const categories = [
   {
     name: "Bahasa",
     Icon: Braces,
-    skills: ["JavaScript", "PHP", "HTML", "CSS"],
+    skills: ["JavaScript", "PHP", "Go", "HTML", "CSS"],
   },
   {
     name: "Frontend",
@@ -17,17 +17,28 @@ const categories = [
   {
     name: "Backend",
     Icon: Server,
-    skills: ["Go", "Gin", "Node.js", "Express", "Laravel", "REST API"],
+    skills: ["Gin", "Node.js", "Express", "Laravel", "REST API"],
   },
   {
     name: "Database",
     Icon: Database,
-    skills: ["MySQL"],
+    skills: ["MySQL", "PostgreSQL"],
   },
   {
     name: "Tools & Workflow",
     Icon: Wrench,
-    skills: ["Git", "GitHub", "VS Code", "Figma", "Vite"],
+    skills: [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Figma",
+      "Vite",
+      "Antigravity IDE",
+      "Codex",
+      "OpenCode",
+      "Antigravity CLI",
+      "Stitch",
+    ],
   },
 ];
 
