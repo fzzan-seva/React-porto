@@ -48,7 +48,7 @@ function Skills() {
           />
         </motion.div>
 
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {categories.map((category, index) => (
             <motion.div
               key={category.name}
@@ -56,7 +56,7 @@ function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.4, delay: index * 0.06, ease: "easeOut" }}
-              className="rounded-xl border border-border bg-surface/40 p-6 transition-colors hover:border-primary/50"
+              className="rounded-2xl border border-border bg-surface/40 p-5 transition-all hover:-translate-y-1 hover:border-primary/50"
             >
               <div className="mb-5 flex items-center gap-3">
                 <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-card text-primary">

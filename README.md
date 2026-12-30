@@ -1,13 +1,18 @@
-# Seva — Portofolio Web Developer
+# Seva — Fauzan Seva Nugraha
+
+> Personal portfolio of a junior web developer from Soreang, Indonesia.
+
+[![Live site](https://img.shields.io/badge/Live%20site-seva--porto.vercel.app-c7f36b?style=flat-square&labelColor=0d0d0d)](https://seva-porto.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-fzzan--seva-c7f36b?style=flat-square&labelColor=0d0d0d&logo=github&logoColor=white)](https://github.com/fzzan-seva)
 
 Portofolio pribadi **Fauzan Seva Nugraha (Seva)** — siswa kelas 12 PPLG,
 SMK Yadika Soreang. Dibangun untuk menampilkan proyek nyata, teknologi yang
 digunakan, dan jalur kontak untuk peluang **PKL (magang)**, kolaborasi, dan
 proyek freelance.
 
-## Gambaran
+## Tentang proyek
 
-- Tema gelap minimalis (charcoal) dengan satu aksen warna violet.
+- Bold editorial dark UI dengan lime accent.
 - Konten utama dalam bahasa Indonesia.
 - Halaman beranda satu halaman: Hero, Tentang, Keahlian, Proyek, Kontak.
 - Halaman studi kasus per proyek di `/project/:id`.
@@ -32,6 +37,8 @@ proyek freelance.
 - Dukungan aksesibilitas: heading semantik, label form, fokus yang terlihat,
   `prefers-reduced-motion`.
 - Meta SEO: deskripsi, Open Graph, Twitter Card, `lang="id"`.
+- Responsive layout untuk mobile, tablet, dan desktop.
+- Reduced-motion support untuk pengunjung yang membatasi animasi.
 
 ## Menjalankan secara lokal
 
@@ -100,10 +107,10 @@ Untuk menambahkan sertifikat sungguhan: isi `src/data/certificates.js` sesuai
 contoh di dalam file (nama, penerbit, tanggal, deskripsi, dan gambar asli
 sertifikat). Section akan muncul kembali secara otomatis.
 
-## Deployment (Vercel)
+## Deployment
 
-Proyek ini terhubung ke Vercel dengan framework preset otomatis (Vite).
-Setiap push ke branch `main` akan memicu build `npm run build` dan deploy.
+Proyek ini terhubung ke Vercel dengan framework preset otomatis (Vite). Push ke
+branch production akan memicu build `npm run build` dan deployment.
 
 - Situs produksi: <https://seva-porto.vercel.app>
 - Repositori: <https://github.com/fzzan-seva/React-porto>

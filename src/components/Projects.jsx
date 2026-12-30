@@ -23,7 +23,7 @@ function Projects() {
           />
         </motion.div>
 
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-12">
           {projects.map((project, index) => (
             <motion.article
               key={project.id}
@@ -31,12 +31,12 @@ function Projects() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.45, delay: index * 0.07, ease: "easeOut" }}
-              className="group flex flex-col overflow-hidden rounded-xl border border-border bg-surface/40 transition-colors duration-300 hover:border-primary/50"
+              className={`group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface/40 transition-all duration-300 hover:-translate-y-1 hover:border-primary/60 ${index === 0 ? "lg:col-span-7" : "lg:col-span-5"}`}
             >
               <ProjectCover
                 monogram={project.monogram}
                 category={project.category}
-                className="aspect-[16/10] border-b border-border"
+                className={`${index === 0 ? "aspect-[16/9]" : "aspect-[16/10]"} border-b border-border`}
               />
 
               <div className="flex flex-1 flex-col p-6">

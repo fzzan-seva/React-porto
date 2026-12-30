@@ -6,7 +6,7 @@ function SectionHeading({ eyebrow, title, description }) {
           {eyebrow}
         </p>
       )}
-      <h2 className="font-display text-3xl font-semibold tracking-tight text-text text-balance sm:text-4xl">
+      <h2 className="font-display text-4xl font-semibold leading-[1] tracking-[-0.04em] text-text text-balance sm:text-5xl">
         {title}
       </h2>
       {description && (

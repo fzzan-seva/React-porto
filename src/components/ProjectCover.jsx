@@ -11,9 +11,9 @@ function ProjectCover({ monogram = "", category = "", className = "" }) {
   return (
     <div
       aria-hidden="true"
-      className={`relative isolate overflow-hidden bg-surface ${className}`}
+      className={`relative isolate overflow-hidden bg-[#1b1d18] ${className}`}
     >
-      <div className="absolute inset-0 bg-grid opacity-[0.12]" />
+      <div className="absolute inset-0 bg-grid opacity-[0.18]" />
       <div className="absolute -right-12 -top-16 h-44 w-44 rounded-full bg-primary/20 blur-3xl" />
       <div className="absolute -bottom-20 -left-12 h-44 w-44 rounded-full bg-accent/10 blur-3xl" />
 
@@ -21,7 +21,7 @@ function ProjectCover({ monogram = "", category = "", className = "" }) {
         <span className="font-mono text-[0.7rem] uppercase tracking-[0.28em] text-primary">
           {category}
         </span>
-        <span className="font-display text-5xl font-semibold tracking-tight text-text/25 sm:text-6xl">
+        <span className="font-display text-6xl font-semibold tracking-[-0.08em] text-text/30 sm:text-7xl">
           {monogram}
         </span>
       </div>

@@ -2,16 +2,16 @@
 
 @theme {
   /* Palette — near-black charcoal with a single restrained violet accent */
-  --color-background: #0b0b0d;
-  --color-surface: #121216;
-  --color-card: #17171c;
-  --color-border: #26262d;
+  --color-background: #0d0d0d;
+  --color-surface: #151515;
+  --color-card: #1c1c1b;
+  --color-border: #30302d;
 
-  --color-primary: #8b7cf6;
-  --color-accent: #c4b5fd;
+  --color-primary: #c7f36b;
+  --color-accent: #e4ff9b;
 
-  --color-text: #f1f0ee;
-  --color-muted: #9c9ca6;
+  --color-text: #f5f1e8;
+  --color-muted: #a6a49e;
 
   /* Typography */
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
