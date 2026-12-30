@@ -7,14 +7,45 @@
  *   backend repositories are owned by a teammate (@farhanline), so it is
  *   presented as a team project, not as sole work.
  * - "Template E-Commerce – Elegant Black & Gold" and "Web Perpustakaan Digital" are personal repos.
- * - No project currently has a verified live demo URL, so `demo` is omitted
- *   unless a real deployment exists.
+ * - Cakapp.in has a verified live deployment and is included as a demo link.
  *
  * To add a project, append a new object with the same shape. `cover` is a
  * decorative monogram cover; replace `monogram`/`category` when real
  * screenshots are available.
  */
 const projects = [
+  {
+    id: 4,
+    title: "Cakapp.in",
+    category: "Chat & Collaboration",
+    monogram: "CA",
+    summary:
+      "Aplikasi chat dan kolaborasi yang sudah di-deploy, dengan kontribusi backend di awal lalu berkembang menjadi fullstack.",
+    overview:
+      "Cakapp.in adalah aplikasi chat dan kolaborasi berbasis Next.js dan Go Gin. Saya berkontribusi pada pengembangan backend di fase awal, kemudian mengambil peran fullstack untuk menghubungkan API dengan antarmuka dan menyelesaikan fitur dari sisi frontend maupun backend.",
+    problem:
+      "Menyediakan ruang komunikasi dan kolaborasi yang terpusat untuk membantu pengguna bekerja bersama secara lebih teratur.",
+    role:
+      "Kontribusi dimulai dari backend menggunakan Go dan Gin, lalu berkembang menjadi fullstack dengan mengerjakan integrasi serta fitur frontend menggunakan Next.js.",
+    tech: ["Go", "Gin", "Next.js", "TypeScript"],
+    features: [
+      "Backend API menggunakan Go dan Gin",
+      "Frontend berbasis Next.js",
+      "Pengembangan fitur dari sisi backend hingga fullstack",
+      "Deployment production di cakapp.in",
+    ],
+    decisions: [
+      "Memulai kontribusi dari backend agar fondasi API dan alur data stabil.",
+      "Memperluas kontribusi ke fullstack untuk menyatukan pengalaman pengguna dengan kebutuhan backend.",
+    ],
+    links: [
+      {
+        label: "Live demo",
+        short: "Live",
+        href: "https://cakapp.in",
+      },
+    ],
+  },
   {
     id: 1,
     title: "POS System",

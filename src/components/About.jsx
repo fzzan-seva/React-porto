@@ -4,9 +4,9 @@ import SectionHeading from "./SectionHeading";
 
 const facts = [
   { label: "Pendidikan", value: "Kelas 12 PPLG — SMK Yadika Soreang" },
+  { label: "PKL", value: "9 November – 2 Maret · 4 bulan" },
   { label: "Fokus", value: "Frontend & backend web" },
-  { label: "Stack utama", value: "React · Node.js · Laravel" },
-  { label: "Status", value: "Terbuka untuk PKL / magang" },
+  { label: "Status", value: "Sedang menjalani PKL" },
 ];
 
 function About() {
@@ -42,8 +42,8 @@ function About() {
             <p>
               Saya belajar dengan membangun aplikasi, bukan hanya dari teori.
               Beberapa proyek yang saya kerjakan mencakup sistem kasir,
-              toko online, dan manajemen perpustakaan — menggunakan React,
-              Vue, Laravel, Node.js, Express, dan MySQL. Dari proyek-proyek
+              toko online, manajemen perpustakaan, dan Cakapp.in — menggunakan
+              React, Next.js, Vue, Laravel, Go, Gin, Node.js, Express, dan MySQL. Dari proyek-proyek
               tersebut saya berlatih menyusun antarmuka, membangun API,
               merancang basis data, serta membaca dan memperbaiki kode yang
               sudah ada.
@@ -51,8 +51,8 @@ function About() {
             <p>
               Saya terbuka pada masukan, senang memecahkan masalah, dan
               berusaha menulis kode yang rapi serta mudah dirawat. Tujuan saya
-              berikutnya adalah tumbuh melalui program PKL (magang) dan
-              proyek nyata bersama tim.
+              berikutnya adalah terus tumbuh melalui PKL dan proyek nyata
+              bersama tim.
             </p>
           </motion.div>
 

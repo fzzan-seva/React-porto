@@ -12,12 +12,12 @@ const categories = [
   {
     name: "Frontend",
     Icon: LayoutDashboard,
-    skills: ["React", "Vue", "Tailwind CSS", "Blade"],
+    skills: ["React", "Next.js", "Vue", "Tailwind CSS", "Blade"],
   },
   {
     name: "Backend",
     Icon: Server,
-    skills: ["Node.js", "Express", "Laravel", "REST API"],
+    skills: ["Go", "Gin", "Node.js", "Express", "Laravel", "REST API"],
   },
   {
     name: "Database",

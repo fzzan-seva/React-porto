@@ -61,8 +61,8 @@ function Hero() {
 
           <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 border-t border-border pt-5 font-mono text-xs uppercase tracking-[0.16em] text-muted">
             <span><strong className="text-text">03</strong> selected projects</span>
-            <span><strong className="text-text">04+</strong> core technologies</span>
-            <span className="text-primary">Available for PKL</span>
+            <span><strong className="text-text">06+</strong> core technologies</span>
+            <span className="text-primary">Currently on PKL</span>
           </div>
 
           <div className="mt-9 flex items-center gap-4">

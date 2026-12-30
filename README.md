@@ -28,6 +28,10 @@ proyek freelance.
 - [lucide-react](https://lucide.dev/) (ikon)
 - [oxlint](https://oxc.rs/) (linting)
 
+Project pilihan terbaru: [Cakapp.in](https://cakapp.in), aplikasi chat dan
+kolaborasi dengan backend Go/Gin dan frontend Next.js. Kontribusi saya dimulai
+dari backend lalu berkembang menjadi fullstack.
+
 ## Fitur
 
 - Navigasi responsif dengan menu mobile dan status bagian aktif.

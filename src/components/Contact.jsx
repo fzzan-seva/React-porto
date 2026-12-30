@@ -96,7 +96,7 @@ function Contact() {
           <SectionHeading
             eyebrow="Kontak"
             title="Punya ide? Mari bikin sesuatu yang berguna."
-            description="Saya terbuka untuk PKL (magang), kolaborasi, maupun proyek freelance. Kirim pesan melalui formulir di samping — pesan akan diteruskan ke WhatsApp saya."
+            description="Saya sedang menjalani PKL dan tetap terbuka untuk kolaborasi maupun proyek freelance. Kirim pesan melalui formulir di samping — pesan akan diteruskan ke WhatsApp saya."
           />
         </motion.div>
 
